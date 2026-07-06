@@ -1,0 +1,5 @@
+2026-07-06 05:28:50 | WARNING  | trading_bot | Running in --mock mode: no real API call will be made.
+2026-07-06 05:28:50 | INFO     | trading_bot.orders | Submitting order (MOCK): symbol=ETHUSDT side=BUY type=STOP qty=0.5 price=3500.0 stop_price=3480.0 tif=GTC
+2026-07-06 05:28:50 | DEBUG    | trading_bot.client | MOCK REQUEST (no network call) symbol=ETHUSDT side=BUY type=STOP qty=0.5 price=3500.0
+2026-07-06 05:28:50 | DEBUG    | trading_bot.client | MOCK RESPONSE {'orderId': 5730542, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'STOP', 'executedQty': '0.5', 'avgPrice': '3500.00', 'mock': True}
+2026-07-06 05:28:50 | INFO     | trading_bot.orders | Order accepted (MOCK): {'orderId': 5730542, 'symbol': 'ETHUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'STOP', 'executedQty': '0.5', 'avgPrice': '3500.00', 'mock': True}

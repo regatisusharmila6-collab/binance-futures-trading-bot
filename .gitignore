@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Keep the sample log files that ship with the repo, but ignore fresh
+# rotated/local log output from your own runs if you don't want to commit it.
+trading_bot.log
+trading_bot.log.*

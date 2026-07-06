@@ -1,0 +1,5 @@
+2026-07-06 05:27:56 | WARNING  | trading_bot | Running in --mock mode: no real API call will be made.
+2026-07-06 05:27:56 | INFO     | trading_bot.orders | Submitting order (MOCK): symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=65000.0 stop_price=None tif=GTC
+2026-07-06 05:27:56 | DEBUG    | trading_bot.client | MOCK REQUEST (no network call) symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=65000.0
+2026-07-06 05:27:56 | DEBUG    | trading_bot.client | MOCK RESPONSE {'orderId': 5676634, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.01', 'avgPrice': '65000.00', 'mock': True}
+2026-07-06 05:27:56 | INFO     | trading_bot.orders | Order accepted (MOCK): {'orderId': 5676634, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.01', 'avgPrice': '65000.00', 'mock': True}
